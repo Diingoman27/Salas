@@ -1,2 +1,2 @@
-# Salas
+# SALAS
 Proyecto mathus
